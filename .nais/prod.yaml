@@ -172,6 +172,15 @@ spec:
         - application: vis-stilling-veileder
           namespace: toi
           cluster: prod-gcp
+        - application: k9-punsj-frontend
+          namespace: k9saksbehandling
+          cluster: prod-gcp
+        - application: k9-sak
+          namespace: k9saksbehandling
+          cluster: prod-fss
+        - application: ung-sak
+          namespace: k9saksbehandling
+          cluster: prod-gcp
   envFrom:
     - secret: modiacontextholder-unleash-api-token
   env:
